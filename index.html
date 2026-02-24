@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMS Training Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="bg-shape bg-shape-1"></div>
+    <div class="bg-shape bg-shape-2"></div>
+    <div class="bg-shape bg-shape-3"></div>
+
+    <!-- Navigation Sidebar -->
+    <nav class="sidebar">
+        <div class="logo">
+            <i class="fa-solid fa-truck-medical"></i>
+            <span>EMS Portal</span>
+        </div>
+        <ul class="nav-links">
+            <li class="active" data-view="dashboard">
+                <i class="fa-solid fa-table-columns"></i>
+                <span>Dashboard</span>
+            </li>
+            <li data-view="training">
+                <i class="fa-solid fa-person-running"></i>
+                <span>My Training</span>
+            </li>
+            <li data-view="certifications">
+                <i class="fa-solid fa-award"></i>
+                <span>Certifications</span>
+            </li>
+            <li data-view="catalog">
+                <i class="fa-solid fa-store"></i>
+                <span>Course Catalog</span>
+            </li>
+            <li data-view="library">
+                <i class="fa-solid fa-book-journal-whills"></i>
+                <span>Textbook Library</span>
+            </li>
+        </ul>
+        <div class="user-profile">
+            <div class="avatar">JD</div>
+            <div class="user-info">
+                <h4>John Doe</h4>
+                <p>Paramedic II</p>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <!-- Top Header Navigation (Mobile mostly) -->
+        <header class="topbar">
+            <div class="mobile-menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="page-title">
+                <h1 id="current-page-title">Dashboard</h1>
+            </div>
+            <div class="topbar-actions">
+                <button class="action-btn notifications-btn">
+                    <i class="fa-regular fa-bell"></i>
+                    <span class="badge">3</span>
+                </button>
+                <div class="offline-indicator hidden">
+                    <i class="fa-solid fa-cloud-bolt"></i> Offline Mode
+                </div>
+            </div>
+        </header>
+
+        <!-- View Container -->
+        <div id="view-container" class="view-container">
+            <!-- Views will be injected here via app.js -->
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
